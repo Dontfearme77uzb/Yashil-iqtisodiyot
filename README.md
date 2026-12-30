@@ -1,2 +1,2 @@
-# Yashil-iqtisodiyot
-Krossvord oʻyin
+jkh
+
